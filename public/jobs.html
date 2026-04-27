@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - JobPortal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main_div">
+        <header class="top_nav">
+            <h1 class="logo_text">JobPortal</h1>
+            <nav class="nav_links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html" class="active">Find Jobs</a>
+                <a href="auth.html">Login</a>
+            </nav>
+        </header>
+
+        <main class="jobs_layout">
+            <aside class="sidebar_filters">
+                <div class="box1">
+                    <div class="box3" style="margin-top: 20px;">
+                    <h2>Tech News</h2>
+                    <div id="news_container">
+                        <p>Loading news...</p>
+                    </div>
+                </div>
+                    <h2>Filter Results</h2>
+                    <form id="filter_form">
+                        <div class="filter_group">
+                            <label>Search Title/Skills</label>
+                            <input type="text" id="search_keyword" placeholder="e.g. Node.js, Frontend">
+                        </div>
+                        <div class="filter_group">
+                            <label>Location</label>
+                            <select id="location_select">
+                                <option value="all">All Locations</option>
+                                <option value="Remote">Remote</option>
+                                <option value="On-site">On-site</option>
+                            </select>
+                        </div>
+                        <div class="filter_group">
+                            <label>Type</label>
+                            <select id="type_select">
+                                <option value="all">All Types</option>
+                                <option value="Internship">Internship</option>
+                                <option value="Full-Time">Full-Time</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn_primary">Apply Filters</button>
+                    </form>
+                </div>
+            </aside>
+
+            <section class="job_listings_area">
+                <h2>Available Opportunities</h2>
+                <div id="job_results_container">
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer_div">
+            <p>JobPortal 2026 | Built for Students</p>
+        </footer>
+    </div>
+    <script src="nav.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

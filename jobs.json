@@ -1,0 +1,26 @@
+[
+  {
+    "id": "job_001",
+    "title": "Frontend Developer Intern",
+    "company": "Tech Corp",
+    "location": "Remote",
+    "type": "Internship",
+    "skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": "job_002",
+    "title": "Node.js Backend Engineer",
+    "company": "Data Systems Inc.",
+    "location": "On-site",
+    "type": "Full-Time",
+    "skills": ["Node.js", "Express", "MongoDB"]
+  },
+  {
+    "id": "job_003",
+    "title": "Full Stack Intern",
+    "company": "Web Solutions",
+    "location": "Remote",
+    "type": "Internship",
+    "skills": ["JavaScript", "HTML", "Node.js"]
+  }
+]
